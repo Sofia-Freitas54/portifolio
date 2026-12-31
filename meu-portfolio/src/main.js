@@ -86,7 +86,7 @@ window.addEventListener('DOMContentLoaded', calcularTempoEmpresa);
 // 3. EFEITO DE DIGITAÇÃO (TYPING EFFECT)
 // ==========================================
 document.addEventListener('DOMContentLoaded', () => {
-  const textoCompleto = "Dados | Análise de Dados | Python | SQL";
+  const textoCompleto = "Dados | Engenharia de Dados | Python | SQL | Databricks";
   let index = 0;
   const velocidade = 60; // Velocidade da digitação em milissegundos por letra
   const elemento = document.getElementById('typing-text');
